@@ -1,16 +1,16 @@
 {
-  "version": "12.3.0",
+  "version": "12.4.0",
   "description": "Fix coding tasks in disposable Boat sandboxes",
   "homepage": "https://github.com/zozo123/boat-factory",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/zozo123/boat-factory/releases/download/v12.3.0/boatfactory-windows-amd64.exe",
-      "hash": "7e59b272bb79aa8b64876165e53af2cf198f8cce760877c44daf3fa26daadb40",
+      "url": "https://github.com/zozo123/boat-factory/releases/download/v12.4.0/boatfactory-windows-amd64.exe",
+      "hash": "449247c8184083de7d1415b245dcc5fc9753be62ea62b080bc7200ae0e7af72b",
       "bin": [["boatfactory-windows-amd64.exe", "boatfactory"]]
     },
     "arm64": {
-      "url": "https://github.com/zozo123/boat-factory/releases/download/v12.3.0/boatfactory-windows-arm64.exe",
-      "hash": "764fcd08344ad9fa987bcbd3a26bfa3abb3326d7a4470a5b125e7c9841a42d84",
+      "url": "https://github.com/zozo123/boat-factory/releases/download/v12.4.0/boatfactory-windows-arm64.exe",
+      "hash": "020704d62c590736bbaa024951230cdbc8986ee96f4859ee489ebd48e40f6f93",
       "bin": [["boatfactory-windows-arm64.exe", "boatfactory"]]
     }
   },
